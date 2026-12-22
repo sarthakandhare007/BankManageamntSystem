@@ -8,5 +8,7 @@ public interface IBank {
 	
 	List<Bank>getAllBank();
 	
+	void addBank(Bank bank);
+	
 
 }

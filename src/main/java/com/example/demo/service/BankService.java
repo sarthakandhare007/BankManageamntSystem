@@ -21,6 +21,13 @@ public class BankService implements IBank{
 		return bankRepository.findAll();
 	}
 
+
+	@Override
+	public void addBank(Bank bank) {
+
+		bankRepository.save(bank);
+	}
+
 	
 
 }
