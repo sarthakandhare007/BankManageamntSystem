@@ -10,26 +10,7 @@
 
 <body>
 
-    <div class="container mt-5">
-
-        <h2>Add Student</h2>
-
-       <form th:action="@{/savebank}" th:object="${bank}" method="post">
-		
-		<label>Name</label>
-		<input type="text" class="form-control" th:field="*{name}" placeholder="Account holder name">
-		
-		<br> <br>
-		
-		<input type="text" class="form-control" th:field="*{balance}" placeholder="Account balance">
-		<br><br>
-		
-		<button type="submit" class="btn-primary">ADD BANK</button>
-		
-		
-	   </form>
-
-    </div>
+ 
 
 </body>
 </html>

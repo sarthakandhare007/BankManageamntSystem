@@ -8,12 +8,15 @@ import jakarta.persistence.Id;
 @Entity
 public class Bank {
 	
-	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	Integer acc_no;
 	String name;
 	Double balance;
+	@Override
+	public String toString() {
+		return "Bank [acc_no=" + acc_no + ", name=" + name + ", balance=" + balance + "]";
+	}
 	public Bank(Integer acc_no, String name, Double balance) {
 		super();
 		this.acc_no = acc_no;
@@ -42,6 +45,8 @@ public class Bank {
 	public void setBalance(Double balance) {
 		this.balance = balance;
 	}
+	
+	
 	
 	
 
