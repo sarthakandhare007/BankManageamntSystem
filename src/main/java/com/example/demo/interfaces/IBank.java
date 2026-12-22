@@ -6,8 +6,7 @@ import com.example.demo.entity.Bank;
 
 public interface IBank {
 	
-	List<Bank> getAll();
+	List<Bank>getAllBank();
 	
-	public void addBank(Bank bank);
 
 }
