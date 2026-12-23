@@ -10,5 +10,7 @@ public interface IBank {
 	
 	void addBank(Bank bank);
 	
+	public Bank getBankById(Integer id);
+	
 
 }
