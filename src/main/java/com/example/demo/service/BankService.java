@@ -1,3 +1,4 @@
+
 package com.example.demo.service;
 
 import java.util.List;
@@ -8,26 +9,28 @@ import org.springframework.stereotype.Service;
 import com.example.demo.entity.Bank;
 import com.example.demo.interfaces.IBank;
 import com.example.demo.repository.BankRepository;
+
 @Service
-public class BankService implements IBank{
-	
-	@Autowired
-	BankRepository bankRepository;
-	
+public class BankService implements IBank {
 
-	@Override
-	public List<Bank> getAllBank() {
-		
-		return bankRepository.findAll();
-	}
+    @Autowired
+    BankRepository bankRepository;
 
+    @Override
+    public List<Bank> getAllBank() {
 
-	@Override
-	public void addBank(Bank bank) {
+        return bankRepository.findAll();
+    }
 
-		bankRepository.save(bank);
-	}
+    @Override
+    public void addBank(Bank bank) {
 
-	
+        bankRepository.save(bank);
+    }
 
+    @Override
+    public Bank getBankById(Integer id) {
+
+        return bankRepository.findById(id).orElse(null);
+    }
 }
